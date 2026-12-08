@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Better Tube",
+  "version": "1.0",
+
+  "description": "Tune your youtube experiance",
+
+  "icons": {
+    "96": "icons/better-tube-96.png"
+  },
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "bettertube@upendra.com",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["betterTube.js"]
+    }
+  ]
+}
