@@ -1,27 +1,24 @@
 {
+  "description": "Tune your youtube experiance.",
   "manifest_version": 3,
   "name": "Better Tube",
   "version": "1.0",
-
-  "description": "Tune your youtube experiance",
-
+  "homepage_url": "https://github.com/upendrapant/better-tube",
   "icons": {
     "96": "icons/better-tube-96.png"
   },
-
+  "permissions": ["activeTab", "scripting"],
   "browser_specific_settings": {
     "gecko": {
-      "id": "bettertube@upendra.com",
+      "id": "bettertube@upendrapant.com",
       "data_collection_permissions": {
         "required": ["none"]
       }
     }
   },
-
-  "content_scripts": [
-    {
-      "matches": ["*://*.youtube.com/*"],
-      "js": ["betterTube.js"]
-    }
-  ]
+  "action": {
+    "default_icon": "icons/better-tube-96.png",
+    "default_title": "Better TUbe",
+    "default_popup": "popup/index.html"
+  }
 }
