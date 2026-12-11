@@ -1,5 +1,5 @@
 {
-  "description": "Tune your youtube experiance.",
+  "description": "Tune your youtube viewing experiance.",
   "manifest_version": 3,
   "name": "Better Tube",
   "version": "1.0",
@@ -10,7 +10,7 @@
   "permissions": ["activeTab", "scripting"],
   "browser_specific_settings": {
     "gecko": {
-      "id": "bettertube@upendrapant.com",
+      "id": "bettertube@upendrapant.com.np",
       "data_collection_permissions": {
         "required": ["none"]
       }
